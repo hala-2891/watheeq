@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Management</title>
+    <link rel="stylesheet" href="add.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- القائمة الجانبية -->
+    <aside class="sidebar">
+        <ul class="sidebar-menu">
+            <li><a href="#">1</a></li>
+            <li><a href="index.html">Book Management</a></li>
+            <li><a href="#">3</a></li>
+            <li><a href="#">4</a></li>
+        </ul>
+    </aside>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="main-content">
+        <header class="header">
+            <div class="icon-name">
+                <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="icon" class="icon">
+                <h1 class="title">Admin Management</h1>
+            </div>
+        </header>
+
+        <section class="book-section">
+            <div class="book-card">
+                <div class="book-image-container">
+                    <!-- مربع الصورة لاختيار الصورة -->
+                    <div class="image-upload" onclick="document.getElementById('fileInput').click()">
+                        <img src="https://via.placeholder.com/100x90" alt="Book Image" class="book-image" id="bookImage">
+                       
+                    </div>
+                    <!-- حقل لاختيار الصورة -->
+                    <input type="file" id="fileInput" style="display: none;" onchange="previewImage(event)">
+                </div>
+
+                <div class="book-details">
+                    <label for="bookTitle">اسم الكتاب:</label>
+                    <input type="text" id="bookTitle" placeholder="أدخل اسم الكتاب" class="input-field" onchange="updateBookTitle()">
+
+                    <label for="isbn">رقم ISBN:</label>
+                    <input type="text" id="isbn" placeholder="أدخل رقم ISBN" class="input-field" onchange="updateIsbn()">
+
+                    
+                </div>
+
+               
+                <button class="save-button" onclick="saveData()">save</button>
+            </div>
+        </section>
+    </div>
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+.header {
+    background-color: #f5ebe0; /* لون بني فاتح */
+    padding: 20px;
+    text-align: left; /* محاذاة لليسار */
+    border-bottom: 2px solid #d3bfa2; /* خط خفيف أسفل الهيدر */
+    margin-right: 1px; /* مساحة للقائمة الجانبية */
+}
+
+.icon-name {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 24px;
+    color: #5d4037; /* لون النص */
+    margin: 0;
+    border: none;
+    background-color: #f5ebe0;
+}
+
+
+/* ✅ تعديل اتجاه الصورة والمعلومات ✅ */
+.book-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 50px;
+    flex-direction: row-reverse; /* ✅ يجعل الصورة على اليمين والمعلومات على اليسار */
+}
+
+/* صورة الغلاف على اليمين */
+.book-cover img {
+    width: 150px;
+  
+  
+}
+
+/* معلومات الكتاب على اليسار */
+.book-info {
+    max-width: 500px;
+    text-align: right;
+}
+
+.book-info h2 {
+    color: #5d4037;
+    margin-bottom: 10px;
+}
+
+.book-info p {
+    font-size: 18px;
+    color: #3f2424;
+    margin: 5px 0;
+}
+/* الأزرار */
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 15px;
+}
+
+.edit-button, .cancel-button {
+    font-size: 18px;
+    padding: 10px 30px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.edit-button {
+    background-color: #a58e87;
+    color: white;
+}
+
+.cancel-button {
+    background-color: #d9534f;
+    color: white;
+}
+
+.edit-button:hover {
+    background-color: #4a322b;
+}
+
+.cancel-button:hover {
+    background-color: #c9302c;
+}

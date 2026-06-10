@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الكتاب</title>
+    <link rel="stylesheet" href="edit.css">
+  
+</head>
+
+<body>
+
+   
+    <header class="header">
+        <div class="icon-name">
+            <img id="header-icon" src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="icon" class="icon">
+            <input type="text" id="header-title" class="title" value="Admin Management">
+        </div>
+    </header>
+
+   
+    <section class="book-container">
+
+       
+        <div class="book-cover">
+            <img id="book-cover" src="C:\Users\User\Pictures\Desktop\placeholder.jpeg" alt="غلاف الكتاب">
+            <input type="file" id="upload-cover" accept="image/*">
+        </div>
+
+        <!-- معلومات الكتاب -->
+        <div class="book-info">
+            <input type="text" id="book-title" class="book-title" value="مقدمة ابن خلدون">
+            <p><strong>الكاتب:</strong> <input type="text" id="author" value="ابن خلدون"></p>
+            <p><strong>التصنيف:</strong> <input type="text" id="category" value="تاريخ وفلسفة"></p>
+            <p><strong>نبذة:</strong> <textarea id="description">مقدمة ابن خلدون من أشهر الكتب في الفكر والتاريخ والعمران البشري.</textarea></p>
+            <p><strong>سنة الإصدار:</strong> <input type="number" id="year" value="1377"></p>
+            <p><strong>عدد الصفحات:</strong> <input type="number" id="pages" value="465"></p>
+            <p><strong>ISBN:</strong> <input type="text" id="isbn" value="2883729838"></p>
+        </div>
+
+    </section>
+
+    <!-- ✅✅✅ الأزرار ✅✅✅ -->
+    <div class="buttons-container">
+       <a href="index.html"> <button class="edit-button" id="save-button">seve </button></a>
+        <a href="index.html"><button class="cancel-button">cancl</button></a>
+    </div>
+
+    <script src="edit.js"></script>
+
+</body>
+</html>

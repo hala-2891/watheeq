@@ -1,0 +1,174 @@
+/* تنسيق زر حفظ لليسار نهاية الكارد */
+.save-button {
+    background-color: #9d8465;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-left: 459px; /* مسافة بين زر الحفظ وبقية المحتوى */
+    transition: background-color 0.3s ease;
+}
+
+.save-button:hover {
+    background-color: #a06f45;
+}
+
+/* تنسيق مربع الصورة */
+.image-upload {
+    width: 100px;
+    height: 90px;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    margin-right: 20px; /* إضافة مسافة بين مربع الصورة ومربعات البيانات */
+}
+
+.image-upload img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.image-upload span {
+    font-size: 30px;
+    color: #91979d;
+    position: absolute;
+}
+
+/* تنسيق حاوية الصورة */
+.book-image-container {
+    position: relative;
+    margin-right: 20px;
+}
+
+/* تنسيق الحقول */
+.input-field {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* التنسيق العام للصفحة */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    display: flex;
+    flex-direction: row-reverse; /* لجعل القائمة الجانبية على اليمين */
+}
+
+/* القائمة الجانبية */
+.sidebar {
+    width: 250px; /* عرض القائمة */
+    height: 100vh; /* ارتفاع ملء الشاشة */
+    background-color: #5d4037; /* لون بني غامق */
+    color: #fff;
+    padding: 20px;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    position: fixed; /* تثبيت القائمة */
+    right: 0; /* تثبيت القائمة على اليمين */
+    top: 0;
+}
+
+.sidebar-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #7d5a4a; /* خط أسفل العنوان */
+    padding-bottom: 10px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin: 10px 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #7d5a4a; /* خطوط خفيفة بين العناصر */
+}
+
+
+.sidebar-menu a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.sidebar-menu a:hover {
+    color: #d3bfa2; /* لون أفتح عند التمرير */
+}
+
+/* الهيدر */
+.header {
+    background-color: #f5ebe0; /* لون بني فاتح */
+    padding: 20px;
+    text-align: left; /* محاذاة لليسار */
+    border-bottom: 2px solid #d3bfa2; /* خط خفيف أسفل الهيدر */
+    margin-right: 1px; /* مساحة للقائمة الجانبية */
+}
+
+.icon-name {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 24px;
+    color: #5d4037; /* لون النص */
+    margin: 0;
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+    flex: 1;
+    padding: 1px;
+    margin-right: 270px; /* مساحة للمحتوى بحيث لا يغطيه الشريط الجانبي */
+}
+
+/* مستطيل الكتاب في المنتصف */
+.book-section {
+    display: flex;
+    justify-content: center; /* لتوسيط المحتوى */
+    align-items: center;
+    height: 80vh; /* مركز المحتوى عموديًا */
+}
+
+.book-card {
+    display: flex;
+    justify-content: flex-start; /* وضع العناصر في البداية */
+    align-items: center; /* محاذاة العناصر عموديًا */
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    padding: 15px;
+    width: 928px;
+    height: auto; /* لضبط الارتفاع حسب المحتوى */
+    background-color: #fff;
+}
+
+
+.book-details {
+    display: flex;
+    flex-direction: column; /* وضع الاسم والوصف بشكل عمودي */
+}

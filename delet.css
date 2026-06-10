@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    display: flex;
+    flex-direction: row-reverse; /* لجعل القائمة الجانبية على اليمين */
+}
+
+/* القائمة الجانبية */
+.sidebar {
+    width: 250px; /* عرض القائمة */
+    height: 100vh; /* ارتفاع ملء الشاشة */
+    background-color: #5d4037; /* لون بني غامق */
+    color: #fff;
+    padding: 20px;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    position: fixed; /* تثبيت القائمة */
+    right: 0; /* تثبيت القائمة على اليمين */
+    top: 0;
+}
+
+.sidebar-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #7d5a4a; /* خط أسفل العنوان */
+    padding-bottom: 10px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin: 10px 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #7d5a4a; /* خطوط خفيفة بين العناصر */
+}
+
+.sidebar-menu li:last-child {
+    border-bottom: none; /* إزالة الخط الأخير */
+}
+
+.sidebar-menu a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.sidebar-menu a:hover {
+    color: #d3bfa2; /* لون أفتح عند التمرير */
+}
+
+/* الهيدر */
+.header {
+    background-color: #f5ebe0; /* لون بني فاتح */
+    padding: 20px;
+    text-align: left; /* محاذاة لليسار */
+    border-bottom: 2px solid #d3bfa2; /* خط خفيف أسفل الهيدر */
+    margin-right: 1px; /* مساحة للقائمة الجانبية */
+}
+
+.icon-name {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 24px;
+    color: #5d4037; /* لون النص */
+    margin: 0;
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+    flex: 1;
+    padding: 1px;
+    margin-right: 270px; /* مساحة للمحتوى بحيث لا يغطيه الشريط الجانبي */
+}
+/* تنسيق الزر */
+.add-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 90%; /* توسيط الزر عموديًا */
+    left: 6%; /* توسيط الزر أفقيًا */
+    width: 50px; /* عرض الدائرة */
+    height: 50px; /* ارتفاع الدائرة */
+    border-radius: 50%; /* لتحويل الشكل إلى دائرة */
+    background-color: #fff; /* اللون الأبيض للخلفية */
+    border: 2px solid #755846; /* حدود الدائرة بلون رمادي */
+    color: #776c62; /* لون النص */
+    font-size: 32px; /* حجم الزائد */
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* تأثير التمرير */
+.add-button:hover {
+    background-color: #776c62; /* تغيير لون الخلفية عند التمرير */
+    color: #fff; /* تغيير لون النص عند التمرير */
+    border-color: #fff; /* تغيير لون الحدود */
+}

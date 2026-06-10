@@ -1,0 +1,213 @@
+/* تنسيق الجسم */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    display: flex;
+    flex-direction: row-reverse; /* لجعل القائمة الجانبية على اليمين */
+}
+
+/* القائمة الجانبية */
+.sidebar {
+    width: 250px; /* عرض القائمة */
+    height: 100vh; /* ارتفاع ملء الشاشة */
+    background-color: #5d4037; /* لون بني غامق */
+    color: #fff;
+    padding: 20px;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+    position: fixed; /* تثبيت القائمة */
+    right: 0; /* تثبيت القائمة على اليمين */
+    top: 0;
+}
+
+.sidebar-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #7d5a4a; /* خط أسفل العنوان */
+    padding-bottom: 10px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin: 10px 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #7d5a4a; /* خطوط خفيفة بين العناصر */
+}
+
+.sidebar-menu li:last-child {
+    border-bottom: none; /* إزالة الخط الأخير */
+}
+
+.sidebar-menu a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.sidebar-menu a:hover {
+    color: #d3bfa2; /* لون أفتح عند التمرير */
+}
+
+/* الهيدر */
+.header {
+    background-color: #f5ebe0; /* لون بني فاتح */
+    padding: 20px;
+    text-align: left; /* محاذاة لليسار */
+    border-bottom: 2px solid #d3bfa2; /* خط خفيف أسفل الهيدر */
+    margin-right: 1px; /* مساحة للقائمة الجانبية */
+}
+
+.icon-name {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 24px;
+    color: #5d4037; /* لون النص */
+    margin: 0;
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+    flex: 1;
+    padding: 1px;
+    margin-right: 270px; /* مساحة للمحتوى بحيث لا يغطيه الشريط الجانبي */
+}
+
+/* مستطيل الكتاب في المنتصف */
+.book-section {
+    display: flex;
+    justify-content: center; /* لتوسيط المحتوى */
+    align-items: center;
+    height: 80vh; /* مركز المحتوى عموديًا */
+}
+
+.book-card {
+    display: flex;
+    justify-content: flex-start; /* وضع العناصر في البداية */
+    align-items: center; /* محاذاة العناصر عموديًا */
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    padding: 15px;
+    width: 928px;
+    height: auto; /* لضبط الارتفاع حسب المحتوى */
+    background-color: #fff;
+}
+
+.book-image {
+    width: 100px;
+    height: 90px;
+    object-fit: cover; /* تعديل لاحتواء الصورة داخل الحجم المحدد */
+    margin-right: 10px;
+}
+
+.book-details {
+    display: flex;
+    flex-direction: column; /* وضع الاسم والوصف بشكل عمودي */
+}
+
+.book-title {
+    font-size: 28px; /* خط كبير لاسم الكتاب */
+    font-weight: bold;
+    color: #5d4037;
+    margin: 0;
+}
+
+.book-description {
+    font-size: 16px;
+    color: #5d4037;
+    margin-top: 10px; /* مسافة بين العنوان والوصف */
+    text-align: left; /* محاذاة الوصف لليسار */
+}
+.book-isbn {
+font-size: 18px;
+color:#7d5a4a;
+margin-left: auto;
+
+}
+
+/* زر الخيارات */
+.options {
+    position: relative;
+    display: inline-block;
+    margin-left: auto; /* لجعل زر الخيارات على اليمين */
+}
+
+.options-button {
+    background: none;
+    border: none;
+    color: #542b1e;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.options-menu {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 30px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.options-menu.show {
+    display: block;
+}
+
+.options-menu button {
+    background: none;
+    border: none;
+    color: #5d4037;
+    padding: 10px 20px;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.options-menu button:hover {
+    background-color: #f5ebe0;
+}
+/* الفاصل بين الكاردين */
+.book-section {
+    display: flex;
+    justify-content: center; /* لتوسيط المحتوى */
+    align-items: flex-start; /* محاذاة الكاردين في الأعلى */
+    flex-direction: column; /* لتظهر الكاردات فوق بعضها */
+    gap: 20px; /* إضافة مسافة بين الكاردين */
+}
+/* زر الإضافة على اليسار وبدون دائرة */
+.add-button {
+    display: block;
+    margin: 20px 0;
+    padding: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    border: none;
+    background: none;
+    color: #91979d;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: left;
+}
+  
+.add-button:hover {
+    color: #b3b6ba;
+}
